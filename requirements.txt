@@ -1,0 +1,27 @@
+# MetaTrader5 Integration
+# NOTE: MT5 only works on Python 3.8-3.11. If you have Python 3.12+, please install Python 3.11
+# Download Python 3.11: https://www.python.org/downloads/release/python-3110/
+# Also requires MT5 terminal to be installed: https://www.metatrader5.com/en/download
+
+# AI & Machine Learning
+google-generativeai
+
+# Web Dashboard
+streamlit
+streamlit-authenticator
+
+# Technical Analysis
+pandas
+numpy
+
+# Data Visualization
+plotly
+
+# Telegram Notifications
+python-telegram-bot
+
+# Environment Variables
+python-dotenv
+
+# Utilities
+pytz
